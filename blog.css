@@ -1,0 +1,8 @@
+/* Regole solo del blog «Dati e territori». styles.css e' una copia del sito, rinnovata da album.py a ogni giro:
+   cio' che vale solo qui sta in questo file, che album.py non tocca. */
+
+/* Le quattro figurine delle sezioni su una riga sola (Federico, 1 dic 2026). Sotto i 577 px restano due per riga,
+   come nel sito: quattro carte su un telefono sarebbero larghe meno di 80 px. */
+@media (min-width: 577px) {
+  .carte-pagina { max-width: none; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 1.2rem; }
+}
