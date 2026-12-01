@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Dati e territori</title>
+<link>https://datieterritori.github.io/en/</link>
+<atom:link href="https://datieterritori.github.io/en/index.xml" rel="self" type="application/rss+xml"/>
+<description>Economic analysis built on public data, with charts and sources.</description>
+<generator>quarto-1.9.30</generator>
+<lastBuildDate>Sun, 29 Nov 2026 07:00:00 GMT</lastBuildDate>
+<item>
+  <title>Income inequality has become emissions inequality too</title>
+  <dc:creator>Federico Ninivaggi</dc:creator>
+  <link>https://datieterritori.github.io/posts/2026-11-29-income-inequality-has-become-emissions-inequality-too/</link>
+  <description><![CDATA[ 
+
+
+
+
+<style>:root{--tema:#1F6F78;--tema-fg:#F4EEDF;--tema-acc:#F2B544;--tema-ink:#1F6F78;--tinta:#E4E8E0;}</style>
+<article class="brief-carta" style="--fig-bg:#1F6F78;--fig-fg:#F4EEDF;--fig-acc:#F2B544"><header class="brief-testa"><p class="testata-num">Nº 13 · brief · Nov 29, 2026</p><h1 class="apertura-titolo">Income inequality has become emissions inequality too</h1><p class="tag-riga"><a class="tag-argomento" href="../../en/index.html#category=Jobs and income">Jobs and income</a><a class="tag-argomento" href="../../en/index.html#category=Public policy">Public policy</a></p></header>
+<p>For Italy, the long-run series shows a close link between inequality in income and inequality in emissions, and points towards environmental policies that do not treat all citizens as equal emitters and equal contributors to pollution.</p>
+<p><img src="https://datieterritori.github.io/posts/2026-11-29-income-inequality-has-become-emissions-inequality-too/figure_1_equivalence.png" class="img-fluid" alt="Bar chart. One hundred bars, one for each hundredth of Italians from poorest to richest, show greenhouse gas emissions per person in 2019. The bars rise slowly from about 3 to about 29 tonnes; the last one, the richest 1%, reaches 61 tonnes. The first 18 bars share the colour of the last one, which is drawn as their sum: the emissions of the poorest 18%, about 11 million people, equal those of the richest 1%, about 600,000 people. Source: World Inequality Database, modelled estimates."></p>
+<p>The chart ranks Italians by income percentile, one hundred groups of equal size ordered from poorest to richest, and shows the average emissions per person in each group. The level of the richest 1% equals the combined emissions of the 18 poorest percentiles.</p>
+<p>In 1990 the richest 1% emitted as much as the poorest 14%. The gap widened until 2000 and has barely moved since. Over the same period the income of the richest 1%, relative to the average income, rose by two fifths and their relative emissions by slightly more than their income. The widening of the gap therefore comes mainly from growing income inequality.</p>
+<p>The poorest half of Italians cut their emissions after 2008, in the years between the financial crisis and the sovereign debt crisis. The richest 1% increased their emissions until 2006 and then cut them by a similar proportion.</p>
+<p>More than half of the emissions of the richest 1% come from investment, that is from the capital they own, while for lower income groups investment barely counts. Across Europe, between 1990 and 2015, the richest 10% emitted as much as the poorest half, according to evidence from Oxfam and the Stockholm Environment Institute.</p>
+<p>The findings for Italy and Europe call for a fresh look at the environmental policies that European countries and Italy have adopted. A uniform tax for everyone, on heating fuel for example, would take a larger share of the incomes of poor households than of rich ones, although poor households emit less and tend to be the group most exposed to climate change and to the harm done by pollution. A targeted tax on private flights or luxury cars would reach less than half of the emissions of the richest 1%. A policy aimed at the main source of pollution of the richest 1% should also look at the investments they make.</p>
+<p>Another route to fairer policies would be to introduce a price on emissions whose revenue goes back to citizens as an equal cheque for everyone. People who emit less than the average would receive more than they pay, while those who emit more would pay the difference. At a price of €100 per tonne, for example, the cheque would come to about €900 per person a year. A person in the poorest half would pay about €500, a person in the richest 1% about €6,100.</p>
+<p>The World Inequality Database figures used here are estimates, derived partly from the income and wealth of each group, so the link between income and emissions is in part an assumption built into the estimates. To study how income, consumption, pollution and wealth connect, household spending data collected by Istat, the Italian national statistics office, converted into greenhouse gases item by item, would help.</p>
+<p><em>Sources.</em> <a href="https://wid.world/">World Inequality Database</a>, carbon footprints by income group, Italy, 1990-2019. Oxfam and Stockholm Environment Institute, <a href="https://www.oxfam.org/en/research/confronting-carbon-inequality-european-union"><em>Confronting carbon inequality in the European Union</em></a>, 2020.</p>
+
+
+<footer class="brief-piede"><a class="testata-torna" href="../../en/brief.html">↩ back to Brief</a></footer></article>
+
+
+<div class="firma-post">
+<p>Federico Ninivaggi · November 29, 2026</p>
+</div>
+
+ ]]></description>
+  <category>Jobs and income</category>
+  <category>Public policy</category>
+  <guid>https://datieterritori.github.io/posts/2026-11-29-income-inequality-has-become-emissions-inequality-too/</guid>
+  <pubDate>Sun, 29 Nov 2026 07:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>When a public guarantee is voided, the working paper in a video</title>
+  <dc:creator>Federico Ninivaggi</dc:creator>
+  <link>https://datieterritori.github.io/posts/2026-11-17-when-a-public-guarantee-is-voided-the-working-paper-in-a-vid/</link>
+  <description><![CDATA[ 
+
+
+
+
+<style>:root{--tema:#2B2D42;--tema-fg:#F4EEDF;--tema-acc:#F2B544;--tema-ink:#2B2D42;--tinta:#E5E2DB;}</style>
+<header class="apertura column-screen" style="--fig-bg:#2B2D42;--fig-fg:#F4EEDF;--fig-acc:#F2B544"><div class="apertura-dentro"><div class="apertura-testo"><p class="testata-num">Nº 10 · video · Nov 17, 2026</p><h1 class="apertura-titolo">When a public guarantee is voided, the working paper in a video</h1><p class="apertura-sommario">Italy’s Central Guarantee Fund refuses to pay if the bank screened the loan without due diligence: the argument of the working paper and the case of Banca Progetto.</p><p class="tag-riga"><a class="tag-argomento" href="../../en/index.html#category=Markets and credit">Markets and credit</a><a class="tag-argomento" href="../../en/index.html#category=Public policy">Public policy</a></p><a class="testata-torna" href="../../en/video.html">↩ back to Video</a></div></div></header>
+<p>Italy’s Central Guarantee Fund repays the bank most of a small-firm loan that goes unpaid. The repayment is voided if the bank screened the loan without due diligence, and the working paper «Guarantees That Negligence Voids» studies what this does to the bank’s incentives and to its capital. The video follows the argument to the case of Banca Progetto in under two minutes.</p>
+<div class="quarto-video"><video id="video_shortcode_videojs_video1" class="video-js vjs-default-skin vjs-big-play-centered vjs-fluid" controls="" preload="auto" data-setup="{}" title="Guarantees That Negligence Voids, the video"><source src="video_moral_hazard_sito_en.mp4"></video></div>
+<p>The figures in the video come from the manuscript.</p>
+
+
+
+
+<div class="firma-post">
+<p>Federico Ninivaggi · November 17, 2026</p>
+</div>
+
+ ]]></description>
+  <category>Markets and credit</category>
+  <category>Public policy</category>
+  <guid>https://datieterritori.github.io/posts/2026-11-17-when-a-public-guarantee-is-voided-the-working-paper-in-a-vid/</guid>
+  <pubDate>Tue, 17 Nov 2026 07:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Planned AI power is heading to smaller US cities</title>
+  <dc:creator>Federico Ninivaggi</dc:creator>
+  <link>https://datieterritori.github.io/posts/2026-11-14-smaller-us-cities-and-planned-ai-power/</link>
+  <description><![CDATA[ 
+
+
+
+
+<style>:root{--tema:#E58A4E;--tema-fg:#2B2118;--tema-acc:#1F3A5F;--tema-ink:#A3461A;--tinta:#F8EBDC;}</style>
+<header class="apertura column-screen apertura-grafici" style="--fig-bg:#E58A4E;--fig-fg:#2B2118;--fig-acc:#1F3A5F"><div class="apertura-dentro"><div class="apertura-testo"><p class="testata-num">Nº 08 · charts · Nov 14, 2026</p><h1 class="apertura-titolo">Planned AI power is heading to smaller US cities</h1><p class="apertura-sommario">Where the large AI data centers tracked by Epoch AI plan their power, county by county.</p><p class="tag-riga"><a class="tag-argomento" href="../../en/index.html#category=Artificial intelligence">Artificial intelligence</a><a class="tag-argomento" href="../../en/index.html#category=Places">Places</a></p><a class="testata-torna" href="../../en/grafici.html">↩ back to Charts</a></div></div><div class="apertura-grafico">
+<p><img src="https://datieterritori.github.io/posts/2026-11-14-smaller-us-cities-and-planned-ai-power/figura.png" class="img-fluid" alt="Map of the contiguous United States with counties shaded in three classes and orange circles for 77 large AI data centers, followed by bars of the share of land, population, ordinary data centers and AI power in each class. Smaller cities, metro areas under one million people, hold 29% of Americans, 42% of the AI power drawn today and 58% of the power planned."></p>
+</div></header>
+<p>Smaller American cities hold under a third of the population and more than half of the power planned for large AI data centers.</p>
+<p>The map shows the 77 large AI data centers in the United States tracked by the research institute Epoch AI. The solid disc is the power each site draws today and the ring the power planned by 2030. Blue counties belong to metro areas under one million people, grey counties to metro areas of one million or more, and pale counties are nonmetro.</p>
+<p>The bars below compare the three types of county. Nonmetro counties cover two thirds of the land, yet their share of planned power stays close to their share of Americans. Ordinary data centers mapped by volunteers on OpenStreetMap are mostly in big cities. The smaller cities hold about two fifths of the AI power drawn today and more than half of the power planned.</p>
+<p>The two largest planned sites, Microsoft Fairwater in Racine County, Wisconsin, and OpenAI Stargate in Doña Ana County, New Mexico, are in smaller cities. The largest rural project, OpenAI Stargate Shackelford in Texas, is planned in a county of about three thousand residents.</p>
+<p>For utilities and regional planners in metro areas under one million people, the chart shows that most planned AI power is headed to places like theirs.</p>
+<p><em>Sources: Epoch AI, Frontier Data Centers, data of November 5, 2026, CC-BY 4.0 license; USDA Economic Research Service, Rural-Urban Continuum Codes 2023; US Census Bureau, county boundaries 2023; © OpenStreetMap contributors, downloaded on October 5, 2026, ODbL license.</em></p>
+
+
+
+
+<div class="firma-post">
+<p>Federico Ninivaggi · November 14, 2026</p>
+</div>
+
+ ]]></description>
+  <category>Artificial intelligence</category>
+  <category>Places</category>
+  <guid>https://datieterritori.github.io/posts/2026-11-14-smaller-us-cities-and-planned-ai-power/</guid>
+  <pubDate>Sat, 14 Nov 2026 07:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>The markets’ new heavyweight borrower</title>
+  <dc:creator>Federico Ninivaggi</dc:creator>
+  <link>https://datieterritori.github.io/posts/2026-10-06-the-markets-new-heavyweight-borrower/</link>
+  <description><![CDATA[ 
+
+
+
+
+<style>:root{--tema:#9E3B2A;--tema-fg:#F4EEDF;--tema-acc:#F2C46B;--tema-ink:#9E3B2A;--tinta:#F1E3D9;}</style>
+<header class="apertura column-screen apertura-long" style="--fig-bg:#9E3B2A;--fig-fg:#F4EEDF;--fig-acc:#F2C46B"><div class="apertura-dentro"><div class="apertura-testo"><p class="testata-num">Nº 04 · long read · Oct 6, 2026</p><h1 class="apertura-titolo">The markets’ new heavyweight borrower</h1><p class="apertura-sommario">In twenty-one months Alphabet, Amazon, Meta and Oracle placed 325.7 billion dollars of bonds, with maturities worthy of government debt.</p><p class="tag-riga"><a class="tag-argomento" href="../../en/index.html#category=Artificial intelligence">Artificial intelligence</a><a class="tag-argomento" href="../../en/index.html#category=Markets and credit">Markets and credit</a></p><a class="testata-torna" href="../../en/long.html">↩ back to Long read</a></div></div></header>
+
+<script>(function(){const b=document.querySelector('.barra-lettura');function s(){const h=document.documentElement;
+const t=h.scrollHeight-h.clientHeight;b.style.transform='scaleX('+(t>0?h.scrollTop/t:0)+')';}
+addEventListener('scroll',s,{passive:true});s();})();</script>
+<p><img src="https://datieterritori.github.io/posts/2026-10-06-the-markets-new-heavyweight-borrower/copertina_1920x1080.png" class="img-fluid" alt=""></p>
+<div class="capoverso-primo page-columns page-full">
+<p>Between March and June 2026 Microsoft added 133 billion dollars to an item that does not appear on its balance sheet. The item collects the rents, mostly for data centers, that the group has committed to pay under contracts already signed but not yet commenced: 196.6 billion dollars at the end of March, 329.1 billion dollars at the end of June. Over the same period Microsoft did not register a single bond issue with the US securities regulator, as it has not since January 2025. Microsoft’s case is the extreme one of a trend that has been reshaping the credit market for almost two years. The groups building the infrastructure of artificial intelligence commit to paying huge sums in two forms: bonds, which are debt and appear on the balance sheet, and leases already signed, which the balance sheet does not show and which appear only in the notes.<sup>1</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;Microsoft, 10-Q as of March 31, 2026 and 10-K as of June 30, 2026, note on leases: “additional leases, primarily for datacenters, that had not yet commenced”. No final bond prospectus, 424B2 or 424B5, filed by Microsoft since January 1, 2025.</p></div></div></div>
+<p>In the industry these groups are called hyperscalers: they run computing centers on a planetary scale and sell their capacity, and they are Amazon, Alphabet, Meta, Microsoft and, in the classification of the Financial Times, Oracle. Their debt is measured on the documents that companies must file with the Securities and Exchange Commission, the SEC, which supervises US markets, and on the portfolios that mutual funds disclose every quarter.</p>
+<section id="a-new-borrower" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="a-new-borrower">A new borrower</h2>
+<p>From January 2025 to September 2026 the four groups that finance themselves on the bond market filed 21 final bond prospectuses, for 136 securities and 325.7 billion dollars. Alphabet placed 110.5 billion dollars, Amazon 109.5 billion, Meta 55.0 billion and Oracle 50.8 billion. In the first nine months of 2026 the total placed reached 217.4 billion dollars, 2.0 times that of the whole of 2025.<sup>2</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn2"><p><sup>2</sup>&nbsp;SEC, 424B2 and 424B5 final prospectuses and term sheets, 82 documents downloaded on September 29, 2026; amounts in dollars at the exchange rate of the issue date. In all 21 offerings the amount underwritten by the banks matches the stated total. The register is a lower bound: it excludes issues placed outside the SEC perimeter and the data center vehicles.</p></div></div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://datieterritori.github.io/posts/2026-10-06-the-markets-new-heavyweight-borrower/H1_issuance.png" class="img-fluid figure-img"></p>
+<figcaption>A new heavyweight borrower in the market. Bonds registered with the SEC by the hyperscalers, in billions of dollars, by quarter.</figcaption>
+</figure>
+</div>
+<p>The debt is no longer denominated in dollars alone. Almost a quarter of the amount issued, 23.2 percent, is denominated in other currencies: 42.4 billion dollars in euros, 16.3 billion in Canadian dollars, 13.2 billion in sterling and 3.6 billion in yen. In May 2026 Alphabet placed 576.5 billion yen in seven securities, the last maturing in 2066. The choice of five currencies suggests an issuer looking for buyers in every market.<sup>3</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn3"><p><sup>3</sup>&nbsp;Register of tranches from SEC prospectuses; values in dollars at the exchange rate of the day. Total denominated in dollars: 250.2 billion dollars.</p></div><div id="fn4"><p><sup>4</sup>&nbsp;January-August 2026: 157 billion dollars issued in dollars by the hyperscalers, 212 billion in all currencies, equal to 10 percent of the increase in marketable Treasury debt, Monthly Statement of the Public Debt. F. Ninivaggi, “Il conto della guerra arriva sui titoli di Stato”, LinkedIn, October 2026, in Italian.</p></div></div><p>The amounts remain small next to government bonds. Between January and August 2026 the hyperscalers’ dollar issues weighed about a tenth of the debt added by the US Treasury, and their calendar does not follow that of government bond yields: the rise in Treasury yields in 2026 has mostly different causes, as an earlier analysis showed. The novelty is in the corporate credit market.<sup>4</sup></p>
+</section>
+<section id="debt-for-a-generation" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="debt-for-a-generation">Debt for a generation</h2>
+<p>The average maturity of the 136 securities, weighted by amount, is 16.6 years. 29.3 percent of the amount issued matures in thirty years or more, 10.6 percent in forty years or more. Alphabet and Amazon placed fifty-year securities, and in February 2026 Alphabet issued in sterling a security that matures in 2126. On the fixed-coupon securities alone the four groups pay about 15.9 billion dollars of interest every year.<sup>5</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn5"><p><sup>5</sup>&nbsp;Maturity at the issue date, weighted by amount. Alphabet sterling bond with a 6.125 percent coupon maturing in 2126, 424B2 prospectus filed on February 12, 2026.</p></div></div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://datieterritori.github.io/posts/2026-10-06-the-markets-new-heavyweight-borrower/H2_maturities.png" class="img-fluid figure-img"></p>
+<figcaption>Debt for a generation. Amount issued by maturity, in billions of dollars, January 2025 - September 2026.</figcaption>
+</figure>
+</div>
+<p>The cost of those maturities has grown. On its forty-year bond Meta paid a coupon of 5.75 percent in October 2025 and 6.45 percent in April 2026, and Alphabet went from 5.30 percent in April 2025 to 6.50 percent in August 2026. Meta’s balance sheet at June 30, 2026 shows the weight of long maturities: on bonds outstanding of 84.00 billion dollars, the interest still to be paid until maturity amounts to 89.38 billion dollars, more than the principal itself.<sup>6</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn6"><p><sup>6</sup>&nbsp;Coupons from the prospectuses; pricing dates October 30, 2025 and April 30, 2026. Meta, 10-Q as of June 30, 2026: “$84.00 billion aggregate principal amount of Notes outstanding”, future interest of 4.40 billion dollars within twelve months and 84.98 billion beyond.</p></div></div></section>
+<section id="the-price-of-risk" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="the-price-of-risk">The price of risk</h2>
+<p>The cost of a corporate bond is measured by its spread, that is the extra yield over the US Treasury of the same maturity, expressed in basis points: 85 basis points correspond to 0.85 percent a year. Rating classes should order spreads, so that an AA issuer pays less than an A issuer. In April 2025 Alphabet, rated AA+, placed its ten-year bond at 47 basis points over the Treasury. In August 2026 it paid 85 basis points, 38 basis points more. On the same two dates the average spread of AA bonds stood still at 57 basis points, and that of A bonds fell from 86 to 65 basis points. While the market asked less of A-class borrowers, it asked more of a borrower rated AA+: in August 2026 Alphabet placed above the average of the class below.<sup>7</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn7"><p><sup>7</sup>&nbsp;Spreads stated in Alphabet’s term sheets, FWP, with trade dates of April 28, 2025 and August 6, 2026, “Spread to Benchmark Treasury”, the second filed on August 7, with the ratings stated in the same sheets. ICE BofA indexes of US AA and A bonds, from FRED, same day; the values of August 6 and 7, 2026 coincide. On the forty-year bond Alphabet’s spread rose by 60 basis points. A index: 86 basis points on April 28, 2025, 65 basis points on August 6, 2026. The spread at placement contains the premium needed to place a large offering in a single day, which the index of bonds already outstanding does not have: the overtaking of the A-class average should be read with this caution, while changes over time are comparable.</p></div><div id="fn8"><p><sup>8</sup>&nbsp;Event study on 12 dollar issues; average change on the other days of the same period -0.2 basis points; the widening exceeds 99.9 percent of the averages obtained by randomly drawing twelve days without issues, 10,000 draws. Excluding the windows that straddle the month-end index rebalancing: +2.9 basis points, 99.4th percentile. AAA index: +2.8 basis points, with an increase in 92 percent of the events. The AA index includes, according to FRED, “all securities with a given investment grade rating AA”; the presence of Alphabet bonds is inferred from the AA+ rating in the term sheets, note 7, not verified on the composition of the index.</p></div></div><p>The large issues also seem to move the rest of the market. Between the day before the pricing of the 12 most significant dollar issues and the third day after, the average spread of AA bonds widens on average by 2.6 basis points, against an almost zero change on the other days of the same period. The AA index, however, collects bonds rated AA, and Alphabet is rated AA+, so its widening may include the repricing of Alphabet bonds already outstanding. The index of the class above, AAA, which includes no bonds rated AA, widens by 2.8 basis points around the same events. The widening of the AA index recurs in 83 percent of the events and affects all rating classes alike. With twelve events, many of which fall a few days after quarterly results, the effect of supply cannot be fully separated from that of news on investment.<sup>8</sup></p>
+</section>
+<section id="the-commitments-off-the-balance-sheet" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="the-commitments-off-the-balance-sheet">The commitments off the balance sheet</h2>
+<p>A company’s leverage is usually measured by the ratio of debt to the cash its business generates. For the hyperscalers this measure captures a minority of their commitments. US accounting standards require leases in progress to be recognized on the balance sheet, while leases signed but not yet commenced remain in the notes, and in this form the hyperscalers secure the data centers that others will build for them.<sup>9</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn9"><p><sup>9</sup>&nbsp;Financial statements distinguish the recognized “lease liabilities” from the “leases that have not yet commenced”, reported in the notes.</p></div><div id="fn10"><p><sup>10</sup>&nbsp;SEC, XBRL data from financial statements and text of the notes to 10-K and 10-Q filings as of June 30, 2026, with some exceptions: for Oracle, debt and leases not yet commenced as of May 31, 2026, recognized leases as of August 31, 2026; for Meta, finance leases as of December 31, 2025; for CoreWeave, shown only in the figure, debt as of March 31, 2026. Leases not yet commenced: Microsoft 329.1 billion dollars, Meta 279.0 billion, Oracle 260.0 billion, Amazon 137.2 billion, Alphabet 85.2 billion. Microsoft: “with some arrangements subject to certain contractual conditions being met”. Purchase commitments are left out of the count, as they include items other than leases, such as energy contracts and licenses.</p></div></div><p>In mid-2026 the five groups report 485.9 billion dollars of financial debt and 292.6 billion dollars of leases on the balance sheet. Leases signed and not yet commenced amount to 1,090.5 billion dollars, 2.2 times financial debt. They are not debt in the strict sense: they are future payments, not discounted, under contracts that last up to thirty years, and some of Microsoft’s contracts depend on conditions still to be met. They do, however, give the order of magnitude of fixed commitments that in some cases grow faster than debt. Between March and June 2026 Microsoft’s item grew by more than Meta raised with all the bonds it has issued since 2025, and Meta’s item grew in six months, from December 2025 to June 2026, from 103.77 to 278.99 billion dollars.<sup>10</sup></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://datieterritori.github.io/posts/2026-10-06-the-markets-new-heavyweight-borrower/H3_full_leverage.png" class="img-fluid figure-img"></p>
+<figcaption>Debt is the smaller part of the commitments. Debt, leases and guarantees of the five groups and of CoreWeave in mid-2026, in billions of dollars and in nominal amounts, against annual operating cash flow.</figcaption>
+</figure>
+</div>
+<p>Meta also uses a third form. In October 2025 it set up with a fund of the Blue Owl group a joint company to build a data center campus in Louisiana. It owns 20 percent of the company and does not consolidate it. The partner financed its share by privately placing 27.3 billion dollars of secured bonds, which do not appear on Meta’s balance sheet. Meta’s maximum exposure to loss, given in the notes to its accounts, is 46.03 billion dollars, 55 percent of the financial debt it recognizes.<sup>11</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn11"><p><sup>11</sup>&nbsp;Meta, 2025 10-K, note 5, and 10-Q as of June 30, 2026: “our maximum exposure to loss related to the Venture was $46.03 billion”. Blue Owl Real Estate Net Lease Trust, 10-Q as of September 30, 2025, note 18: “Beignet Investor issued $27,293,849 in senior secured notes with an interest rate of 6.581% and a maturity date of May 30, 2049”, amounts in thousands of dollars. In the N-PORT 2026q2 archives the security appears as “BEIGNET INVESTOR LLC 144A 6.581000% 05/30/2049”, CUSIP 076912AA2: Rule 144A restricts the placement to institutional investors, outside registered prospectuses.</p></div><div id="fn12"><p><sup>12</sup>&nbsp;SEC, XBRL data, twelve months to June 30, 2026, August 31, 2026 for Oracle. Free cash flow computed as operating cash flow minus gross investment in plant: Amazon -11.6 billion dollars, Oracle -28.7 billion. Amazon instead subtracts investment net of sales and incentives and reports a different figure: “Free cash flow decreased to an outflow of $7.6 billion for the trailing twelve months”, 8-K of July 30, 2026, exhibit 99.1. Oracle, 10-K as of May 31, 2026: “Remaining performance obligations were $638 billion and $138 billion as of May 31, 2026 and 2025, respectively”. “Years of cash” are a measure of scale, not a repayment plan.</p></div></div><p>Against these commitments, the operating cash flow of the five groups was 707.3 billion dollars over the last twelve months, and investment in plant absorbs 82.9 percent of that cash. Amazon invested 107 percent of its operating cash flow and Oracle 161 percent, and both closed the last twelve months with negative free cash flow. Oracle’s profile is the most stretched: debt and leases, recognized or still to commence, are worth 9.2 years of its operating cash flow, even though the group reports 638 billion dollars of customer contracts already signed and not yet performed.<sup>12</sup></p>
+</section>
+<section id="who-buys-the-debt" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="who-buys-the-debt">Who buys the debt</h2>
+<p>US mutual funds and ETFs file with the SEC the full list of their holdings every quarter. In the portfolios of February-April 2026 the debt of the artificial intelligence ecosystem, that is the debt of the hyperscalers and of the companies that build or run computing capacity for them, was worth 80.2 billion dollars, against 30.8 billion dollars a year earlier: 2.6 times as much. Oracle is the most widely held borrower, present in 1,190 funds that hold 21.0 percent of its financial debt.<sup>13</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn13"><p><sup>13</sup>&nbsp;SEC, Form N-PORT archives 2025q2 and 2026q2, latest report per fund, portfolios mostly of February-March. Ecosystem: hyperscalers, Meta’s vehicle, CoreWeave and other computing companies, data center securitizations, SoftBank, Nvidia. Oracle debt as of May 31, 2026. N-PORT describes only registered US funds: insurers, pension funds, banks and foreign investors are left out.</p></div><div id="fn14"><p><sup>14</sup>&nbsp;N-PORT 2026q2, aggregation by fund family. The index fund mechanism is an inference about how such funds work, not a measured fact.</p></div></div><p>Four fund families, Vanguard, BlackRock, Capital Group and PIMCO, hold 60.1 percent of the ecosystem’s debt held by US funds. The first two manage mostly index funds, which do not select securities but buy them in proportion to the amount outstanding. The more the hyperscalers issue, the more their debt enters the portfolios of those who have chosen to replicate the whole bond market, and issuers would thus find a buyer that, by construction, does not negotiate on price.<sup>14</sup></p>
+<p>Concentration has also grown. In the 2025 portfolios a single US fund with more than 100 million dollars in assets had over 5 percent of its assets in this debt, and in the 2026 portfolios the funds above that threshold number 37. Funds above 2 percent of assets went from 65 to 269. US funds hold 36 percent of the value of the bonds of Meta’s vehicle, and only 19.0 percent of that value is held by funds that also own Meta bonds. Those who hold both have an exposure to the group larger than the one they read under the heading “Meta”.<sup>15</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn15"><p><sup>15</sup>&nbsp;Funds with more than 100 million dollars in assets. Beignet Investor bonds in funds: 9.7 billion dollars in 317 funds, of which 6.9 billion at PIMCO.</p></div></div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://datieterritori.github.io/posts/2026-10-06-the-markets-new-heavyweight-borrower/H4_funds.png" class="img-fluid figure-img"></p>
+<figcaption>More funds, and more concentrated. US funds by weight of artificial intelligence debt in their assets, 2025 and 2026.</figcaption>
+</figure>
+</div>
+</section>
+<section id="the-labs-downstream" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="the-labs-downstream">The labs downstream</h2>
+<p>The leases signed by the hyperscalers are paid back by the computing contracts that others sign with them, and among the largest of these customers are two unlisted companies, Anthropic and OpenAI, which do not file financial statements with the SEC. The effects appear in the accounts of those who finance them. In the second quarter of 2026 Amazon recorded 53.4 billion dollars of non-operating income, “primarily from our investments in Anthropic”, about two thirds of its pre-tax income for the quarter. The revaluation of Anthropic’s preferred shares alone, 50.5 billion dollars, is worth 1.8 times the quarter’s operating income. The ability of these labs to raise the money with which they pay for computing capacity, and therefore the leases on which data center construction rests, depends largely on their valuation.<sup>16</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn16"><p><sup>16</sup>&nbsp;Amazon, 8-K of July 30, 2026, exhibit 99.1: “non-operating pre-tax other income of $53.4 billion, primarily from our investments in Anthropic”; 10-Q as of June 30, 2026: “upward adjustments of approximately $50.5 billion in Q2 2026”, “primarily from our nonvoting preferred stock in Anthropic”. Operating income for the quarter 27.5 billion dollars, pre-tax income 80.9 billion.</p></div></div></section>
+<section id="the-comparison-with-the-railways" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="the-comparison-with-the-railways">The comparison with the railways</h2>
+<p>A recurring comparison is with the building of the railways in the nineteenth century. In 1847, at the peak of the British Railway Mania, railway investment absorbed 7.3 percent of British gross domestic product, while the 745 billion dollars of investment announced for 2026 by Alphabet, Amazon, Meta and Microsoft is worth 2.4 percent of 2025 US gross domestic product. For credit, the difference that matters concerns financing. The acts of Parliament that authorized the British companies usually allowed borrowing of up to a third of share capital, and when the bubble burst the losses fell on shareholders, while almost no line went bankrupt. The American railways were built mainly with debt, in a corporate bond market then made up mostly of railroad, canal and mining securities: over 1873-1875 the annual default rates of that market added up to 35.9 percent of its par value.<sup>17</sup></p>
+<div class="no-row-height column-margin column-container"><div id="fn17"><p><sup>17</sup>&nbsp;A. Odlyzko, “Collective hallucinations and inefficient markets: The British Railway Mania of the 1840s”, University of Minnesota, 2010, p.&nbsp;34, 7.3 percent of GDP in 1847; note 94, the one-third limit, paraphrased: “The usual provisions allowed railways to raise up to one third of their equity capital in loans”; p.&nbsp;25, “hardly any of the lines went bankrupt”. K. Giesecke, F. A. Longstaff, S. Schaefer and I. Strebulaev, “Corporate bond default risk: A 150-year perspective”, NBER Working Paper 15848, 2010, p.&nbsp;8, “Railroads were built mainly with borrowed money”, and table 3; p.&nbsp;1: “the corporate bond market of the 1860s was composed primarily of railroad, canal, and mining issues”. Announced investment: Financial Times, September 28, 2026; 2025 US GDP from the BEA, through FRED, in the version downloaded for the analysis; the series available on October 6, 2026 raises it by 0.3 percent and leaves the ratio at 2.4 percent.</p></div></div><p>The two models now coexist. On financial debt alone, modest relative to the operating cash flow they generate, the large groups other than Oracle resemble the British companies. Counting the leases already signed, the resemblance fades. The American model resurfaces at the margins, in the vehicles that build data centers with debt and in the computing companies, tied to the large groups by long-term leases. Anyone who wished to measure these commitments could look, beyond bond issuance, at the line in the notes to the accounts that collects leases not yet commenced, where commitments grew faster than debt between December 2025 and June 2026 for Meta, and in the second quarter of 2026 alone for Microsoft.</p>
+<hr>
+<p><em>Analysis of prospectuses, financial statements and fund portfolios filed with the Securities and Exchange Commission, and of Federal Reserve data. Data as of September 29, 2026. The code and checks of the analysis are available on request.</em></p>
+<p><em>English version of the article published in Italian on LinkedIn on 6 October 2026: <a href="../..\posts/2026-10-06-il-nuovo-grande-debitore-dei-mercati/">the Italian version on this site</a> and <a href="https://www.linkedin.com/pulse/il-nuovo-grande-debitore-dei-mercati-federico-ninivaggi-4q22c/">the original on LinkedIn</a>.</em></p>
+
+
+
+
+<div class="firma-post">
+<p>Federico Ninivaggi · October 6, 2026</p>
+</div>
+</section>
+
+
+ ]]></description>
+  <category>Artificial intelligence</category>
+  <category>Markets and credit</category>
+  <guid>https://datieterritori.github.io/posts/2026-10-06-the-markets-new-heavyweight-borrower/</guid>
+  <pubDate>Tue, 06 Oct 2026 06:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
