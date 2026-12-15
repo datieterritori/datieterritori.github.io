@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="it" xml:lang="it"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.30">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Federico Ninivaggi">
+<meta name="description" content="Le merci scambiate tra Ancona e la Grecia sono calate di quasi un terzo in un anno, mentre Brindisi è cresciuta.">
+
+<title>Ancona, Brindisi e la Grecia, storie di porti e merci – Dati &amp; Territori</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-b6a8276bf55561bdbc268162d41bd1f7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-436891ca3defa1a6015623945402ae4d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nessun risultato",
+    "search-matching-documents-text": "documenti trovati",
+    "search-copy-link-title": "Copiare il link nella ricerca",
+    "search-hide-matches-text": "Nascondere i risultati aggiuntivi",
+    "search-more-match-text": "ci sono altri risultati in questo documento",
+    "search-more-matches-text": "ulteriori risultati in questo documento",
+    "search-clear-button-title": "Pulire",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Chiudi",
+    "search-submit-button-title": "Inviare",
+    "search-label": "Ricerca"
+  }
+}</script>
+<style>.quarto-title-meta { display: none !important; }</style>
+
+
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../blog.css">
+<meta property="og:title" content="Ancona, Brindisi e la Grecia, storie di porti e merci – Dati &amp; Territori">
+<meta property="og:description" content="Le merci scambiate tra Ancona e la Grecia sono calate di quasi un terzo in un anno, mentre Brindisi è cresciuta.">
+<meta property="og:image" content="https://datieterritori.github.io/posts/2026-12-15-ancona-brindisi-e-la-grecia-storie-di-porti-e-merci/figura.png">
+<meta property="og:site_name" content="Dati &amp; Territori">
+<meta property="og:image:alt" content="Grafico a linee delle merci scambiate con la Grecia per trimestre, dal 2019 al 2025, nei porti di Ancona e Brindisi. Ancona sale nel 2021 e scende nel corso del 2022 e del 2023: il totale annuo passa da 2.720 migliaia di tonnellate nel 2022 a 1.861 nel 2023. Brindisi cresce dal 2022 e dal primo trimestre 2023 supera Ancona; nel 2025 muove 2.692 migliaia di tonnellate contro le 1.715 di Ancona. Due linee tratteggiate segnano febbraio 2021, quando Grimaldi annuncia la divisione in due della linea per Ancona e la chiusura della Brindisi-Patrasso, e novembre 2022, quando sposta la Europa Palace dalla linea di Ancona a quella di Brindisi. Fonte: Eurostat.">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:width" content="1800">
+<meta name="twitter:title" content="Ancona, Brindisi e la Grecia, storie di porti e merci – Dati &amp; Territori">
+<meta name="twitter:description" content="Le merci scambiate tra Ancona e la Grecia sono calate di quasi un terzo in un anno, mentre Brindisi è cresciuta.">
+<meta name="twitter:image" content="https://datieterritori.github.io/posts/2026-12-15-ancona-brindisi-e-la-grecia-storie-di-porti-e-merci/figura.png">
+<meta name="twitter:image:alt" content="Grafico a linee delle merci scambiate con la Grecia per trimestre, dal 2019 al 2025, nei porti di Ancona e Brindisi. Ancona sale nel 2021 e scende nel corso del 2022 e del 2023: il totale annuo passa da 2.720 migliaia di tonnellate nel 2022 a 1.861 nel 2023. Brindisi cresce dal 2022 e dal primo trimestre 2023 supera Ancona; nel 2025 muove 2.692 migliaia di tonnellate contro le 1.715 di Ancona. Due linee tratteggiate segnano febbraio 2021, quando Grimaldi annuncia la divisione in due della linea per Ancona e la chiusura della Brindisi-Patrasso, e novembre 2022, quando sposta la Europa Palace dalla linea di Ancona a quella di Brindisi. Fonte: Eurostat.">
+<meta name="twitter:image-height" content="1200">
+<meta name="twitter:image-width" content="1800">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Dati &amp; Territori</span>
+    </a>
+  </div>
+          <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../en/index.html"> 
+<span class="menu-text">English</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/federico-ninivaggi"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="../../index.xml"> <i class="bi bi-rss" role="img" aria-label="RSS">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Ricerca"></div>
+      </div> 
+    </nav>
+</header>
+
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+
+
+    
+
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Ancona, Brindisi e la Grecia, storie di porti e merci</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">Territori</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Le merci scambiate tra Ancona e la Grecia sono calate di quasi un terzo in un anno, mentre Brindisi è cresciuta.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Autore/Autrice</div>
+    <div class="quarto-title-meta-contents">
+             <p>Federico Ninivaggi </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Data di Pubblicazione</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">15 dicembre 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<style>:root{--tema:#9E3B2A;--tema-fg:#F4EEDF;--tema-acc:#F2C46B;--tema-ink:#9E3B2A;--tinta:#F1E3D9;}</style>
+<header class="apertura column-screen apertura-long" style="--fig-bg:#9E3B2A;--fig-fg:#F4EEDF;--fig-acc:#F2C46B"><div class="apertura-dentro"><div class="apertura-testo"><p class="testata-num">Nº 18 · long read · 15 dic 2026</p><h1 class="apertura-titolo">Ancona, Brindisi e la Grecia, storie di porti e merci</h1><p class="apertura-sommario">Le merci scambiate tra Ancona e la Grecia sono calate di quasi un terzo in un anno, mentre Brindisi è cresciuta.</p><p class="tag-riga"><a class="tag-argomento" href="../../index.html#category=Territori">Territori</a></p><a class="testata-torna" href="../../sezioni/long.html">↩ torna a Long read</a></div><a class="testata-fig" href="../../sezioni/long.html" aria-hidden="true" tabindex="-1"><span class="fig-num">Nº 04</span><svg class="fig-disegno" viewbox="0 0 160 110"><path d="M80 26 C64 18 38 18 22 24 V94 C38 88 64 88 80 96 Z" fill="currentColor" opacity=".9"></path>
+      <path d="M80 26 C96 18 122 18 138 24 V94 C122 88 96 88 80 96 Z" fill="currentColor" opacity=".7"></path>
+      <g stroke="var(--fig-bg)" stroke-width="2" stroke-linecap="round"><line x1="34" y1="40" x2="68" y2="40"></line>
+      <line x1="34" y1="52" x2="68" y2="52"></line><line x1="34" y1="64" x2="60" y2="64"></line><line x1="92" y1="40" x2="126" y2="40"></line>
+      <line x1="92" y1="52" x2="126" y2="52"></line></g><line x1="80" y1="26" x2="80" y2="96" stroke="var(--fig-acc)" stroke-width="3"></line></svg><span class="fig-nome">Long read</span></a></div></header>
+<div class="barra-lettura" aria-hidden="true"></div>
+<script>(function(){const b=document.querySelector('.barra-lettura');function s(){const h=document.documentElement;
+const t=h.scrollHeight-h.clientHeight;b.style.transform='scaleX('+(t>0?h.scrollTop/t:0)+')';}
+addEventListener('scroll',s,{passive:true});s();})();</script>
+<div class="in-breve">
+<p>Nel 2023 le merci scambiate dal porto di Ancona con la Grecia sono calate di quasi un terzo rispetto all’anno precedente, mentre quelle scambiate da Brindisi sono cresciute di oltre un terzo.</p>
+<p>Dal primo trimestre 2023 Brindisi muove ogni trimestre più merci con la Grecia di quanto faccia Ancona.</p>
+<p>Il picco per Ancona del 2021 cade nell’anno in cui la compagnia Grimaldi ha annunciato una riorganizzazione delle sue linee. Durante il calo, a novembre 2022, la stessa compagnia ha spostato una sua nave dalla linea di Ancona a quella di Brindisi.</p>
+<p>Nel 2025 Ancona ha scambiato con la Grecia oltre un quarto di tonnellate in meno rispetto al 2019. Nello stesso periodo le merci tra l’Italia e i porti greci di Patrasso e Igoumenitsa sono cresciute di oltre il 5%.</p>
+</div>
+<section id="il-calo" class="level2">
+<h2 class="anchored" data-anchor-id="il-calo">Il calo</h2>
+<div class="capoverso-primo">
+<p>Nel 2022 il porto di Ancona ha scambiato, imbarcato e sbarcato, 2,7 milioni di tonnellate di merci con la Grecia. Nel 2023 ne ha mosse 1,9 milioni, quasi un terzo in meno, e nel 2025 il valore è sceso a 1,7 milioni. Nello stesso periodo Brindisi è passata da 1,7 a 2,7 milioni di tonnellate, e Bari è rimasta intorno ai 2 milioni.</p>
+</div>
+<p>Nel totale dei principali porti italiani, con tutti i tipi di carico, le merci scambiate con la Grecia erano 14,7 milioni di tonnellate nel 2019 e 15,4 milioni nel 2025. Ancona ne controllava un sesto e oggi la sua quota è di poco più di un decimo; nello stesso periodo la quota di Brindisi è salita da un ottavo a più di un sesto.</p>
+<p>Riguardo ai passeggeri, Ancona perde più che rispetto alle merci: nel 2025 quelli tra Ancona e la Grecia sono stati 464 mila, il 40% in meno del 2019. Tra i principali porti italiani e la Grecia il calo è stato del 22%. A Brindisi sono cresciuti del 13% nello stesso periodo.</p>
+</section>
+<section id="quando-tutto-sembra-essere-cominciato" class="level2">
+<h2 class="anchored" data-anchor-id="quando-tutto-sembra-essere-cominciato">Quando tutto sembra essere cominciato</h2>
+<p>Il calo di Ancona è cominciato nel corso del 2022. Nel quarto trimestre 2022 le merci scambiate con la Grecia erano 576 mila tonnellate, rispetto a 694 mila un anno prima. Nel primo trimestre 2023 sono scese a 464 mila. Da allora Brindisi supera Ancona in ogni trimestre, fino alla fine del 2025.</p>
+<p><img src="figura.png" class="img-fluid" alt="Grafico a linee delle merci scambiate con la Grecia per trimestre, dal 2019 al 2025, nei porti di Ancona e Brindisi. Ancona sale nel 2021 e scende nel corso del 2022 e del 2023: il totale annuo passa da 2.720 migliaia di tonnellate nel 2022 a 1.861 nel 2023. Brindisi cresce dal 2022 e dal primo trimestre 2023 supera Ancona; nel 2025 muove 2.692 migliaia di tonnellate contro le 1.715 di Ancona. Due linee tratteggiate segnano febbraio 2021, quando Grimaldi annuncia la divisione in due della linea per Ancona e la chiusura della Brindisi-Patrasso, e novembre 2022, quando sposta la Europa Palace dalla linea di Ancona a quella di Brindisi. Fonte: Eurostat."></p>
+<p>Nella figura le due linee si incrociano per l’ultima volta all’inizio del 2023. Il calo ha inizio dal livello più alto del periodo, toccato da Ancona nel 2021 e nel 2022.</p>
+</section>
+<section id="le-compagnie" class="level2">
+<h2 class="anchored" data-anchor-id="le-compagnie">Le compagnie</h2>
+<p>A febbraio 2021 il gruppo Grimaldi ha annunciato una riorganizzazione delle sue linee nell’Adriatico. La linea che toccava Igoumenitsa, Patrasso e Ancona sarebbe stata divisa in due, e secondo Shipping Italy le navi su Ancona sarebbero diventate quattro. Nello stesso periodo, secondo il comunicato di Grimaldi riportato dalla testata, la compagnia ha «cancellato il collegamento ro-pax fra Brindisi e Patrasso lasciando solo un traghetto impiegato fra il Sud Italia e Igoumenitsa». Secondo la testata, il numero di navi Grimaldi tra Italia e Grecia restava lo stesso. Nel 2021 le merci di Ancona con la Grecia sono cresciute del 20% rispetto al 2019, mentre quelle di Brindisi sono calate del 13%. Nello stesso confronto le merci tra l’Italia e i porti greci di Patrasso e Igoumenitsa sono cresciute di quasi il 10%.</p>
+<p>Nel rapporto sul 2022 l’Autorità portuale di Ancona attribuiva il calo delle tonnellate su tir e trailer «principalmente alle variazioni relative al numero di partenze per la Grecia». A novembre 2022 Grimaldi ha spostato la Europa Palace sulla linea tra Brindisi e la Grecia, e secondo Shipping Italy ha prolungato quella linea fino a Patrasso. Fino ad allora, scriveva Shipping Italy, la nave «operava sulla rotta che metteva in relazione il porto italiano di Ancona con la stessa Patrasso e Igoumenitsa». Le fonti consultate non dicono se ad Ancona la nave sia stata sostituita. Il 31 marzo 2023 Grimaldi ha introdotto sulla linea Brindisi-Igoumenitsa la Kydon Palace, che può trasportare fino a 115 camion, al posto della Cruise Smeralda e accanto alla nave Igoumenitsa. Ad Ancona opera anche Anek Superfast, che nel suo orario 2026 ha partenze per Igoumenitsa e per Patrasso. L’orario 2026 di Grimaldi da Ancona non comprende invece partenze per Patrasso. Le fonti consultate non dicono come siano cambiate negli stessi anni le linee di Anek Superfast.</p>
+</section>
+<section id="come-vengono-definite-le-rotte" class="level2">
+<h2 class="anchored" data-anchor-id="come-vengono-definite-le-rotte">Come vengono definite le rotte</h2>
+<p>Nell’Unione europea il trasporto marittimo tra i porti degli Stati è un servizio libero. Le compagnie decidono quali porti toccare, con quali e quante navi. Un’autorità portuale non assegna le linee, può fissare le tasse portuali entro i limiti di legge, affidare in concessione le banchine e promuovere il porto presso le compagnie.</p>
+<p>Anche chi trasporta le merci su strada sceglieva prima la compagnia e poi il porto. Lo indica uno studio di Marco Mazzarino su 50 autotrasportatori greci, intervistati al terminal traghetti di Venezia tra novembre 2002 e gennaio 2003. Mazzarino conclude che la scelta del porto è indiretta, poiché i porti possibili sono quelli serviti dalla compagnia con cui il camionista ha un accordo. Per quasi tutti gli intervistati la frequenza delle partenze era decisiva, mentre i costi del porto avevano un peso minore sulla scelta. Per i camion a pieno carico da e per la Germania lo studio trova una forte preferenza per il tratto di mare più lungo, che favorisce Trieste e Venezia. Mazzarino ipotizza anche un vantaggio di Brindisi: i camion che risalivano dalla Grecia viaggiavano spesso vuoti, e sbarcando a Brindisi potevano caricare merce lungo la strada risalendo l’Italia.</p>
+<p>Dal 2024 si aggiunge il costo delle emissioni. Il sistema europeo di scambio delle quote di emissione, in sigla ETS, copre le grandi navi da carico e passeggeri, e la compagnia paga per le emissioni dei viaggi tra porti dell’Unione. Il costo cresce con il carburante bruciato, quindi pesa di più sulle traversate lunghe: da Ancona a Igoumenitsa una nave Grimaldi impiega 21 ore e mezza. Nel rapporto sul 2025 l’Autorità portuale di Ancona attribuisce il calo dei passeggeri per la Grecia alle toccate in meno, e vi vede un possibile segnale della «reazione delle compagnie alle innovazioni normative, in primis l’ETS che penalizza le tratte di medio raggio». Il rapporto non lega questo costo al calo delle merci. Il costo non può spiegare il calo del 2023, che è avvenuto prima che il sistema di costo delle emissioni investisse il commercio marittimo.</p>
+</section>
+<section id="le-evidenze-principali" class="level2">
+<h2 class="anchored" data-anchor-id="le-evidenze-principali">Le evidenze principali</h2>
+<p>Il traffico marittimo di Ancona con la Grecia sembra seguire le scelte delle compagnie più che la domanda. Tra il 2022 e il 2023 le merci tra l’Italia e i porti greci di Patrasso e Igoumenitsa restano stabili, mentre Ancona perde quasi un terzo. La crescita del 2021 cade nell’anno della riorganizzazione annunciata da Grimaldi, e durante il calo la stessa compagnia ha spostato una sua nave verso Brindisi. Le fonti consultate documentano però le scelte di una sola compagnia. Per Ancona la posizione sulla rotta greca potrebbe dipendere più dalle linee che riesce a trattenere che dalle merci che transitano nell’Adriatico.</p>
+<p>Resta da ricostruire quali partenze siano venute meno, e su quali linee. I numeri legati alle toccate per compagnia e per linea dovrebbero essere in possesso dell’Autorità di sistema portuale del mare Adriatico centrale. Un approfondimento con l’Autorità permetterebbe di misurare quanto del calo viene da ciascuna scelta.</p>
+</section>
+<section id="fonti-e-metodo" class="level2">
+<h2 class="anchored" data-anchor-id="fonti-e-metodo">Fonti e metodo</h2>
+<p>Merci e passeggeri vengono dalle statistiche del trasporto marittimo di Eurostat, tavole <code>mar_go_qm_it</code> e <code>mar_pa_qm_it</code>, licenza CC BY 4.0, scaricate il 1° ottobre 2026. Le merci tra l’Italia e i porti di Patrasso e Igoumenitsa vengono dalla tavola <code>mar_go_qm_el</code>, dichiarate dai porti greci. Le cifre sono somme dei trimestri, con tutti i tipi di carico e le due direzioni. Dal 2023 il carico di Brindisi con la Grecia cambia voce nella classificazione per tipo di carico, quindi il confronto si fa sul totale. Il cambio di voce comincia nel primo trimestre 2023, lo stesso del sorpasso, e dai soli dati non si può escludere un cambio nel modo di rilevare. I dati del 2025 possono ancora essere rivisti. La figura e le cifre si fermano al quarto trimestre 2025. Eurostat misura il peso lordo delle merci, e le sue tonnellate non coincidono con quelle dei rapporti dell’Autorità portuale.</p>
+<p>Le notizie sulle linee vengono da Shipping Italy, articoli del 5 e del 9 febbraio 2021, del 4 novembre 2022 e del 31 marzo 2023. Gli orari 2026 di Grimaldi e di Anek Superfast da Ancona vengono dal sito di prenotazione go-ferry.com. Le norme sono il regolamento CEE 4055/86, la legge 84 del 1994 e il regolamento UE 2017/352; il sistema delle quote di emissione per le navi è descritto nelle domande frequenti della Commissione europea. Lo studio è M. Mazzarino, «Analysis and assessment of port/shipping choice criteria in the ro-ro sector: a case study on the Italy-Greece axis», <em>Pomorski zbornik</em>, 41, n.&nbsp;1, 2003, pp.&nbsp;395-428. I rapporti statistici dell’Autorità di sistema portuale del mare Adriatico centrale sono quelli sul 2022 e sul 2025.</p>
+
+
+<div class="segno-fine" aria-hidden="true"></div>
+<nav class="fine-post" aria-label="Altri post"><div class="fine-coppia"><a class="post-carta" href="../../posts/2026-10-20-il-caro-carburanti-e-l-impatto-su-agricoltori-e-autotrasport/" style="--fig-bg:#9E3B2A;--fig-fg:#F4EEDF;--fig-acc:#F2C46B"><span class="post-carta-num">← precedente · Nº 06 · long read</span><span class="post-carta-titolo">Il caro-carburanti e l'impatto su agricoltori e autotrasportatori</span></a><span></span></div><p class="fine-titolo">Sullo stesso argomento</p><div class="fine-correlati"><a class="post-carta" href="../../posts/2026-12-07-i-passeggeri-tra-italia-e-grecia-in-traghetto-e-in-aereo/" style="--fig-bg:#E58A4E;--fig-fg:#2B2118;--fig-acc:#1F3A5F"><span class="post-carta-num">2026-12-07 · Nº 16 · grafici</span><span class="post-carta-titolo">Il trasporto passeggeri tra Italia e Grecia</span></a><a class="post-carta" href="../../posts/2026-12-01-come-e-distribuito-il-lavoro-al-porto-di-ancona/" style="--fig-bg:#1F6F78;--fig-fg:#F4EEDF;--fig-acc:#F2B544"><span class="post-carta-num">2026-12-01 · Nº 15 · brief</span><span class="post-carta-titolo">Come è distribuito il lavoro al porto di Ancona</span></a></div></nav>
+<div class="firma-post">
+<p>Federico Ninivaggi · 15 dicembre 2026</p>
+</div>
+</section>
+
+</main> 
+
+
+<script>
+
+/* Album: apre e chiude il menu a carte, gira le figurine. Senza JavaScript la voce Album della barra
+
+   porta alla pagina dei temi in fondo al link; con JavaScript apre l'album. */
+
+(function () {
+
+  function gira(fig) {
+
+    const su = fig.classList.toggle('girata');
+
+    fig.querySelector('.fig-gira').setAttribute('aria-pressed', su);
+
+    fig.querySelector('.fig-retro').setAttribute('aria-hidden', !su);
+
+    fig.querySelector('.fig-fronte').setAttribute('tabindex', su ? '-1' : '0');
+
+    fig.querySelector('.fig-retro a').setAttribute('tabindex', su ? '0' : '-1');
+
+  }
+
+  /* le figurine si girano dovunque stiano: nell'album, nella home, nel blog */
+
+  document.addEventListener('click', e => { const b = e.target.closest('.fig-gira'); if (b) gira(b.closest('.fig')); });
+
+  const lingua = location.pathname.startsWith('/en/') ? 'en' : 'it';
+
+  const album = document.getElementById('album-' + lingua);
+
+  if (!album) return;
+
+  let tornaA = null;
+
+  const fermo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function apri(e) {
+
+    if (e) e.preventDefault();
+
+    tornaA = document.activeElement;
+
+    album.hidden = false;
+
+    document.documentElement.classList.add('album-aperto');
+
+    if (!fermo) { album.classList.remove('distribuisci'); void album.offsetWidth; album.classList.add('distribuisci'); }
+
+    album.querySelector('.fig-fronte').focus();
+
+  }
+
+  function chiudi() {
+
+    album.hidden = true;
+
+    document.documentElement.classList.remove('album-aperto');
+
+    album.querySelectorAll('.fig.girata').forEach(gira);
+
+    if (tornaA) tornaA.focus();
+
+  }
+
+  document.querySelectorAll('a[href$="#album"], .navbar a.album-voce').forEach(a => a.addEventListener('click', apri));
+
+  album.querySelector('.album-chiudi').addEventListener('click', chiudi);
+
+  album.addEventListener('click', e => { if (e.target === album) chiudi(); });
+
+  document.addEventListener('keydown', e => {
+
+    if (album.hidden) return;
+
+    if (e.key === 'Escape') chiudi();
+
+    if (e.key === 'Tab') {                                   /* il fuoco resta dentro l'album */
+
+      const f = [...album.querySelectorAll('a[href], button')].filter(x => x.tabIndex >= 0 && x.offsetParent);
+
+      if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+
+      else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+
+    }
+
+  });
+
+})();
+
+</script>
+
+<script>
+
+/* GENERATO da album.py: sulle pagine inglesi il tasto della lingua dice «Italian» e porta alla pagina italiana */
+
+(function () {
+
+  if (document.documentElement.lang !== 'en') return;
+
+  var a = document.getElementById('nav-menu-english') || document.querySelector('.navbar a.nav-link[href$="en/index.html"], .navbar a.nav-link[href="./index.html"]'); if (!a) return;
+
+  var mappa = {"/en/": "/index.html", "/en/grafici.html": "/sezioni/grafici.html", "/en/video.html": "/sezioni/video.html", "/en/brief.html": "/sezioni/brief.html", "/en/long.html": "/sezioni/long.html", "/posts/2026-10-06-the-markets-new-heavyweight-borrower/": "/posts/2026-10-06-il-nuovo-grande-debitore-dei-mercati/", "/posts/2026-11-14-smaller-us-cities-and-planned-ai-power/": "/index.html", "/posts/2026-11-17-when-a-public-guarantee-is-voided-the-working-paper-in-a-vid/": "/posts/2026-11-17-quando-la-garanzia-pubblica-decade-il-working-paper-in-un-vi/", "/posts/2026-11-29-income-inequality-has-become-emissions-inequality-too/": "/posts/2026-11-29-la-disuguaglianza-dei-redditi-e-diventata-anche-la-disuguagl/", "/posts/2026-12-15-ancona-brindisi-and-greece-a-story-of-ports-and-freight/": "/posts/2026-12-15-ancona-brindisi-e-la-grecia-storie-di-porti-e-merci/"};
+
+  var p = location.pathname.replace(/index\.html$/, '');
+
+  var dest = mappa[p] || '/index.html';
+
+  var li = document.createElement('li'); li.className = 'nav-item';
+
+  li.innerHTML = '<a class="nav-link lingua-it" href="' + dest + '" hreflang="it" lang="it"><span class="menu-text" data-breve="IT">Italian</span></a>';
+
+  a.closest('li').replaceWith(li);
+
+})();
+
+</script>
+
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiato!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiato!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/datieterritori\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> 
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p><span class="solo-it">Dati &amp; Territori · di Federico Ninivaggi</span><span class="solo-en">D&amp;T · by Federico Ninivaggi</span></p>
+</div>   
+    <div class="nav-footer-center">
+<p><span class="solo-it">Testi e grafici <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.it">CC BY-NC 4.0</a> · aggiornato il 15 dicembre 2026</span><span class="solo-en">Text and charts <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> · updated 15 December 2026</span></p>
+</div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/federico-ninivaggi">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="../../index.xml">
+      <i class="bi bi-rss" role="img" aria-label="RSS">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

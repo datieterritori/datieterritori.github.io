@@ -5,12 +5,81 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>Dati &amp; Territori</title>
+<title>D&amp;T</title>
 <link>https://datieterritori.github.io/en/</link>
 <atom:link href="https://datieterritori.github.io/en/index.xml" rel="self" type="application/rss+xml"/>
 <description>Economic analysis built on public data</description>
 <generator>quarto-1.9.30</generator>
-<lastBuildDate>Sun, 29 Nov 2026 07:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 07:00:00 GMT</lastBuildDate>
+<item>
+  <title>Ancona, Brindisi and Greece: a story of ports and freight</title>
+  <dc:creator>Federico Ninivaggi</dc:creator>
+  <link>https://datieterritori.github.io/posts/2026-12-15-ancona-brindisi-and-greece-a-story-of-ports-and-freight/</link>
+  <description><![CDATA[ 
+
+
+
+
+<style>:root{--tema:#9E3B2A;--tema-fg:#F4EEDF;--tema-acc:#F2C46B;--tema-ink:#9E3B2A;--tinta:#F1E3D9;}</style>
+<header class="apertura column-screen apertura-long" style="--fig-bg:#9E3B2A;--fig-fg:#F4EEDF;--fig-acc:#F2C46B"><div class="apertura-dentro"><div class="apertura-testo"><p class="testata-num">Nº 17 · long read · Dec 15, 2026</p><h1 class="apertura-titolo">Ancona, Brindisi and Greece: a story of ports and freight</h1><p class="apertura-sommario">Freight between Ancona and Greece fell by almost a third in a single year, while Brindisi gained ground.</p><p class="tag-riga"><a class="tag-argomento" href="../../en/index.html#category=Places">Places</a></p><a class="testata-torna" href="../../en/long.html">↩ back to Long read</a></div></div></header>
+
+<script>(function(){const b=document.querySelector('.barra-lettura');function s(){const h=document.documentElement;
+const t=h.scrollHeight-h.clientHeight;b.style.transform='scaleX('+(t>0?h.scrollTop/t:0)+')';}
+addEventListener('scroll',s,{passive:true});s();})();</script>
+<div class="in-breve">
+<p>In 2023 freight between the port of Ancona and Greece fell by almost a third from the year before, while freight between Brindisi and Greece rose by more than a third.</p>
+<p>Since the first quarter of 2023, Brindisi has moved more freight with Greece than Ancona in every quarter.</p>
+<p>Ancona’s peak in 2021 came in the year the shipping company Grimaldi announced a reorganisation of its lines. During the decline, in November 2022, the same company moved one of its ships from the Ancona line to the Brindisi line.</p>
+<p>In 2025 Ancona handled over a quarter less freight with Greece than in 2019, although freight between Italy and the Greek ports of Patras and Igoumenitsa had grown by more than 5%.</p>
+</div>
+<section id="the-decline" class="level2">
+<h2 class="anchored" data-anchor-id="the-decline">The decline</h2>
+<div class="capoverso-primo">
+<p>In 2022 the port of Ancona, on Italy’s central Adriatic coast, loaded and unloaded 2.7 million tonnes of freight with Greece. In 2023 it handled 1.9 million tonnes, almost a third less than the year before, and in 2025 only 1.7 million. Over the same period Brindisi, a port in Apulia about 500 kilometres to the south-east as the crow flies, went from 1.7 to 2.7 million tonnes, while Bari, in the same region, stayed at around 2 million.</p>
+</div>
+<p>Counting the main Italian ports and all types of cargo, freight with Greece amounted to 14.7 million tonnes in 2019 and 15.4 million in 2025. Ancona’s share of that freight was a sixth and is now little more than a tenth, while Brindisi’s share has risen from an eighth to more than a sixth.</p>
+<p>Ancona has lost a larger share of its passengers than of its freight: 464,000 people travelled by sea between the port and Greece in 2025, 40% fewer than in 2019, while passengers between the main Italian ports and Greece fell by 22%. At Brindisi the number of passengers grew by 13% over the same period.</p>
+</section>
+<section id="when-it-seems-to-have-started" class="level2">
+<h2 class="anchored" data-anchor-id="when-it-seems-to-have-started">When it seems to have started</h2>
+<p>Ancona’s decline began during 2022. In the last quarter of 2022 its freight with Greece was down to 576,000 tonnes, from 694,000 in the same quarter of 2021, and in the first quarter of 2023 it dropped to 464,000 tonnes. From then on Brindisi has been ahead in every quarter, up to the end of 2025.</p>
+<p><img src="https://datieterritori.github.io/posts/2026-12-15-ancona-brindisi-and-greece-a-story-of-ports-and-freight/figura.png" class="img-fluid" alt="Line chart of freight exchanged with Greece by quarter, from 2019 to 2025, in the ports of Ancona and Brindisi. Ancona rises in 2021 and falls during 2022 and 2023: its yearly total goes from 2,720 thousand tonnes in 2022 to 1,861 in 2023. Brindisi grows from 2022 and has been above Ancona in every quarter since the first of 2023; in 2025 it moves 2,692 thousand tonnes, against 1,715 for Ancona. Two dashed lines mark February 2021, when Grimaldi announces that it will split its Ancona line in two and close the Brindisi-Patras line, and November 2022, when it moves the Europa Palace from the Ancona line to the Brindisi line. Source: Eurostat."></p>
+<p>The two lines in the chart cross for the last time at the beginning of 2023, as Ancona comes down from its highest level of the period, reached in 2021 and 2022.</p>
+</section>
+<section id="the-shipping-companies" class="level2">
+<h2 class="anchored" data-anchor-id="the-shipping-companies">The shipping companies</h2>
+<p>In February 2021 the Grimaldi group announced a reorganisation of its Adriatic lines. The line that called at Igoumenitsa, Patras and Ancona was to be split in two, and according to the trade publication Shipping Italy the ships serving Ancona would rise to four. At the same time, according to a Grimaldi statement reported by Shipping Italy, the company cancelled the ferry between Brindisi and Patras and left a single ship running between southern Italy and Igoumenitsa. According to the same publication, the number of Grimaldi ships between Italy and Greece stayed the same. In 2021 Ancona’s freight with Greece was 20% higher than in 2019, while Brindisi’s was 13% lower. Over the same comparison, freight between Italy and the Greek ports of Patras and Igoumenitsa grew by almost 10%.</p>
+<p>In its report on 2022, the port authority of Ancona attributed the fall in tonnes carried on trucks and trailers mainly to changes in the number of departures for Greece. In November 2022 Grimaldi moved the Europa Palace to its line between Brindisi and Greece and, according to Shipping Italy, extended that line to Patras. Until then, Shipping Italy reported, the ship had served the route linking Ancona with Patras and Igoumenitsa. The sources consulted do not say whether it was replaced at Ancona. On 31 March 2023 Grimaldi replaced the Cruise Smeralda, on the line between Brindisi and Igoumenitsa, with the Kydon Palace, a ship that can carry up to 115 trucks, which joined the ship Igoumenitsa on that service. Anek Superfast also sails from Ancona, and its 2026 timetable has departures for Igoumenitsa and Patras. The sources consulted do not say how Anek Superfast’s lines changed over the same years.</p>
+</section>
+<section id="how-routes-are-decided" class="level2">
+<h2 class="anchored" data-anchor-id="how-routes-are-decided">How routes are decided</h2>
+<p>In the European Union, companies are free to run shipping services between the ports of different member states, and they decide which ports to call at and with how many ships. A port authority does not assign the lines. It can set port dues within the limits of the law and grant concessions on the quays, and it can promote the port among shipping companies.</p>
+<p>Truckers, too, used to choose the company first and the port second, according to a study by Marco Mazzarino based on interviews with 50 Greek hauliers at the ferry terminal of Venice between November 2002 and January 2003. He concludes that they choose the port indirectly, because the ports open to them are those served by the company with which they have an agreement. For almost all the hauliers he interviewed the frequency of departures was decisive, while port costs mattered less. For full truckloads to and from Germany the study finds a strong preference for the longest sea crossing, which favours Trieste and Venice. Mazzarino also suggests an advantage of Brindisi: trucks coming up from Greece often travelled empty, and from Brindisi they could pick up goods on their way north through Italy.</p>
+<p>Since 2024 companies have also had to pay for emissions. The EU Emissions Trading System now covers large cargo and passenger ships on voyages between EU ports. The cost grows with the fuel burned, so it weighs more on long crossings: from Ancona to Igoumenitsa a Grimaldi ship takes 21 and a half hours. In its report on 2025, Ancona’s port authority attributes the fall in passengers to Greece to fewer calls, and reads it as a possible sign that companies are reacting to new rules, above all the emissions trading system, which in its words penalises medium-range routes. The report does not link this cost to the fall in freight. The cost cannot explain the fall of 2023, which came before the system reached shipping.</p>
+</section>
+<section id="the-main-findings" class="level2">
+<h2 class="anchored" data-anchor-id="the-main-findings">The main findings</h2>
+<p>Ancona’s sea traffic with Greece seems to follow the decisions of shipping companies more than demand. Between 2022 and 2023 freight between Italy and the Greek ports of Patras and Igoumenitsa held steady, while Ancona lost almost a third. The growth of 2021 came in the year of the reorganisation Grimaldi announced, and during the decline the same company moved one of its ships to Brindisi. The sources consulted, however, document the decisions of a single company. Ancona’s position on the Greek route may depend more on the lines it manages to keep than on the freight that crosses the Adriatic.</p>
+<p>Which departures disappeared, and on which lines, has yet to be reconstructed. The port system authority of the central Adriatic should hold the records of calls by company and by line. Working on them with the authority would make it possible to measure how much of the decline comes from each decision.</p>
+</section>
+<section id="sources-and-method" class="level2">
+<h2 class="anchored" data-anchor-id="sources-and-method">Sources and method</h2>
+<p>Freight and passenger figures come from Eurostat’s maritime transport statistics, tables <code>mar_go_qm_it</code> and <code>mar_pa_qm_it</code>, CC BY 4.0 licence, downloaded on 1 October 2026. They are sums of quarterly data, for all types of cargo and both directions. Freight between Italy and the ports of Patras and Igoumenitsa comes from table <code>mar_go_qm_el</code>, as reported by the Greek ports. Since 2023 Brindisi’s cargo with Greece has been recorded under a different heading in the classification by type of cargo, so the comparison uses the total. The change of heading begins in the first quarter of 2023, the same quarter in which Brindisi overtakes Ancona, and the data alone cannot rule out a change in how the cargo is recorded. The 2025 data may still be revised. The chart and the figures stop at the last quarter of 2025. Eurostat measures the gross weight of goods, and its tonnes do not match those in the port authority’s reports.</p>
+<p>News on the lines comes from Shipping Italy, articles of 5 and 9 February 2021, 4 November 2022 and 31 March 2023. The 2026 timetables of Grimaldi and Anek Superfast from Ancona come from the booking site go-ferry.com. The rules are EEC Regulation 4055/86, Italian Law 84 of 1994 and EU Regulation 2017/352; the European Commission’s frequently asked questions describe the emissions trading system for ships. The study is M. Mazzarino, “Analysis and assessment of port/shipping choice criteria in the ro-ro sector: a case study on the Italy-Greece axis”, <em>Pomorski zbornik</em>, 41, no. 1, 2003, pp.&nbsp;395-428. The statistical reports of the port system authority of the central Adriatic are those on 2022 and 2025.</p>
+
+
+
+
+<div class="firma-post">
+<p>Federico Ninivaggi · December 15, 2026</p>
+</div>
+</section>
+
+ ]]></description>
+  <category>Places</category>
+  <guid>https://datieterritori.github.io/posts/2026-12-15-ancona-brindisi-and-greece-a-story-of-ports-and-freight/</guid>
+  <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Income inequality has become emissions inequality too</title>
   <dc:creator>Federico Ninivaggi</dc:creator>
